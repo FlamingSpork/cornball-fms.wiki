@@ -1,0 +1,15 @@
+Cornball does not automatically generate event schedules, unlike the actual FMS.
+
+`Match Number,Red,Blue,Yellow,Green,Type`  This line is added for readability in a spreadsheet application.
+
+`1,3003,1511,340,20,Practice`  [Match Number],[Team1],[Team2],[Team3],[Team4],[Match Type]
+
+The match types are:
+* Practice
+* Qualification
+* Elimination
+* Final
+
+The numbers of the match types in the [.event](.event) file must be accurate, or the program will segfault.
+
+If you don't know the team numbers for the elimination and final matches yet, you can put zeros, then run through the other matches, then save and exit Cornball.  You can then open schedule.csv and insert the correct numbers, and then relaunch Cornball.
