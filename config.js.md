@@ -1,0 +1,1 @@
+config.js is a JSON-based configuration file that controls the webserver.
