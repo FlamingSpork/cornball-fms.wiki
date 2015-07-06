@@ -1,0 +1,1 @@
+Cornball uses several configuration files to store information.
