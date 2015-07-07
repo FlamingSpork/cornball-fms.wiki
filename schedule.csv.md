@@ -12,6 +12,6 @@ The match types are:
 
 The numbers of the match types in the [.event](.event) file must be accurate, or the program will segfault.
 
-If you don't know the team numbers for the elimination and final matches yet, you can put zeros, then run through the other matches, then save and exit Cornball.  You can then open schedule.csv and insert the correct numbers, and then relaunch Cornball.
+If you don't know the team numbers for the elimination and final matches yet, you can put zeros, then run through the other matches, then save and exit Cornball.  You can then open schedule.csv and insert the correct numbers, and then relaunch Cornball.  After relaunching, you will need to key the scores in to the `Correct Scores` form.
 
 An example of a schedule file can be found [here](https://github.com/FlamingSpork/cornball-fms/blob/master/schedule.csv).
