@@ -17,4 +17,4 @@ If you don't know the team numbers for the elimination and final matches yet, yo
 An example of a schedule file can be found [here](https://github.com/FlamingSpork/cornball-fms/blob/master/schedule.csv).
 
 Example:
-![](http://c1.staticflickr.com/1/379/19496563625_e9ef45af42.jpg)
+![](http://c1.staticflickr.com/1/379/19496563625_e9ef45af42_b.jpg)
