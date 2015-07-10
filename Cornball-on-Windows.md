@@ -10,3 +10,6 @@ Things to install:
 * [Boost](http://boost.org)
 * [PCRE](http://gnuwin32.sourceforge.net/packages/pcre.htm)
 
+When I ran `cmake` for cppcms, I had to specify the location of PCRE, and also use the option `-DDISABLE_GZIP=ON` to remove the dependency on zlib.  I also used `-G "Unix Makefiles"` to generate makefiles which could be built with Cygwin's `make` command.
+
+To build Cornball, I modified the Makefile with the `-I` option to specify the location of Boost, cppcms, and booster (part of cppcms) headers.  I also had to use the `-L` option to specify the location of the cppcms and booster DLL files.
