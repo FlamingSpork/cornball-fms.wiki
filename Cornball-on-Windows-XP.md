@@ -1,3 +1,5 @@
+**Cornball has only been tested on Windows XP at the moment.**
+
 Windows is a gigantic mess from ~~the realm of Satan~~ Microsoft, which is widely used (for some reason) on personal computers.
 
 Cornball can run on Windows with the aid of [Cygwin](http://cygwin.com), a system that provides Linux-like features to Windows users.
