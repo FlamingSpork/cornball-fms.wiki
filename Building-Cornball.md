@@ -10,7 +10,7 @@ Cornball depends on several other libraries and tools:
 
 Installing and building Cornball and its dependencies is a long and involved process.
 
-`sudo apt-get install cmake libpcre3-dev zlib1g-dev libgcrypt11-dev libicu-dev python g++ libboost-dev`
+`sudo apt-get install cmake libpcre3-dev zlib1g-dev libgcrypt11-dev libicu-dev python g++`
 
 `mkdir cornball`
 
